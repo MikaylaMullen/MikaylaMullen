@@ -3,10 +3,10 @@
 ### Hi there, I'm Mikayla 👋
 **Security Analyst | Cyber Threat Intelligence (CTI) & Threat Hunting**
 
-- 🔍 **What I do:** Intelligence-driven threat hunting, deep-dive CVE analyses, threat actor profiling, IOC enrichment, and root cause/blast radius investigations
-- 🛡️ **Core Focus:** Cyber Threat Intelligence (CTI), Incident Response, Detection Engineering, and MITRE ATT&CK TTP mapping
+- 🔍 **What I do:** Intelligence-driven threat hunting, deep-dive CVE analyses, threat actor profiling, IOC enrichment, and RCA
+- 🛡️ **Core Focus:** Cyber Threat Intelligence (CTI), Alert Triage, SOC Analyst, and MITRE ATT&CK TTP mapping
 - 🎓 **Education & Certs:** M.S. in Cybersecurity | M.A. in Forensic Psychology | CompTIA Security+ | ISACA Cybersecurity Audit
-- 📂 **Featured Work:** Explore my pinned [Threat Intel & CVE Portfolio](https://github.com) below
+- 📂 **Featured Work:** Explore my pinned [Threat Intel & CVE Portfolio](https://github.com/MikaylaMullen/Threat-Intel) below
 - 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/mikayla-mullen)
 
 ---
